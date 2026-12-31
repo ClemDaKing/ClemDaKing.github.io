@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.clemdaking.curioquiz",
+      "sha256_cert_fingerprints": [
+        "E3:17:B3:B9:4A:26:6A:E7:60:FD:06:7A:8B:12:8C:2D:6F:FE:B9:A5:F7:32:D8:36:EF:4A:D2:DD:EB:35:E6:DA"
+      ]
+    }
+  }
+]
